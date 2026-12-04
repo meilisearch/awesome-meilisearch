@@ -200,6 +200,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 * [bentools/meilisearch-filters](https://packagist.org/packages/bentools/meilisearch-filters) -  A fluent interface to build Meilisearch filters (PHP)
 * [Mongrel](https://www.visorcraft.com/meilisearch) - A desktop GUI with index and settings browsing, multi search, document CRUD, API key administration, and logical backups
 * [1bench](https://1bench.dev/meilisearch) - A cross-platform desktop GUI for search, vector and SQL databases
+* [MeiliOps](https://github.com/SrilalS/MeiliOps) - An admin console that runs as a desktop app or as a self-hosted team service with SSO, roles and an audit log
 
 **[⬆ back to top](#table-of-contents)**
 

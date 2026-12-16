@@ -264,7 +264,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 ### Social Networks
 * [Twitter](https://twitter.com/meilisearch) - The official Meilisearch Twitter account
 * [LinkedIn](https://www.linkedin.com/company/meilisearch/) - The official Meilisearch LinkedIn account
-* [Discord](https://discord.gg/meilisearch) - The community on Discord
+* [Discord](https://discord.meilisearch.com) - The community on Discord
 
 **[⬆ back to top](#table-of-contents)**
 

@@ -50,6 +50,7 @@ Please take a look at the [Contribution Guidelines](https://github.com/meilisear
 * [Deploy on Railway](https://railway.app/template/meilisearch) - Deploy a Meilisearch instance on Railway
 * [Deploy on Coolify](https://coolify.io/docs/services/meilisearch) - Deploy a Meilisearch instance on Coolify
 * [Deploy on Disco](https://docs.letsdisco.dev/deployment-guides/meilisearch) - Deploy a Meilisearch instance on Disco
+* [Deploy on Control Plane](https://docs.controlplane.com/template-catalog/templates/meilisearch?utm_source=awesome-meilisearch&utm_medium=readme&utm_campaign=upstream-meilisearch) - Deploy an instance on Control Plane, master key required
 
 
 #### Miscellaneous
